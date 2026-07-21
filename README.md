@@ -24,16 +24,6 @@ art-institute-website/
 
 ---
 
-## ✅ المتطلبات المغطاة من التقرير
-
-### العناصر المطلوبة (موجودة كلها):
-- ✓ **صورة معلوماتية** (informative image) - في الصفحة الرئيسية مع alt وصفي مفصل
-- ✓ **صورة زخرفية** (decorative image) - فاصل ديكوري مع `aria-hidden="true"`
-- ✓ **فورم** (form) - فورم التسجيل الكامل مع validation
-- ✓ **فيديو** (video) - مع captions tracks وtranscript
-- ✓ **صوت** (audio) - بودكاست مع transcript كامل
-- ✓ **modal** - 7 modals (newsletter + 6 artwork modals + confirmation modal)
-
 ### دعم العمى (Blindness):
 - ✓ HTML5 semantic elements (header, nav, main, section, article, footer)
 - ✓ ARIA live regions على رسائل النموذج
@@ -90,61 +80,6 @@ art-institute-website/
 
 ---
 
-## 🧪 كيف تختبر إمكانية الوصول
-
-### الاختبار الآلي (Automated Tools):
-1. **WAVE** - افتح https://wave.webaim.org/ والصق رابط الموقع
-2. **Accessibility Cloud Lite** - https://www.accessibilitycloud.com/
-3. **AEL Accessibility Checker** - افتحه على المتصفح
-
-### الاختبار اليدوي (Manual Testing):
-1. **Keyboard Navigation**: 
-   - استخدم Tab, Shift+Tab, Enter, Escape, Arrow keys
-   - تأكد أن كل العناصر فيها focus indicator واضح
-   - جرب فتح modal بـ Enter وإغلاقه بـ Escape
-
-2. **Screen Reader**: 
-   - حمّل NVDA (https://www.nvaccess.org/) - مجاني
-   - افتح الموقع وتنقل به بالـ headings (H key)
-   - استمع لـ alt text على الصور والـ form labels
-
-3. **Color Contrast**:
-   - استخدم https://webaim.org/resources/contrastchecker/
-   - تأكد كل النصوص ≥ 4.5:1 (Normal) أو ≥ 3:1 (Large)
-
-4. **Zoom 200%**:
-   - اضغط Ctrl + (Cmd + على ماك) عدة مرات للوصول لـ 200%
-   - تأكد لا يوجد horizontal scrolling
-
-5. **Motion Toggle**:
-   - في إعدادات النظام: Reduce Motion
-   - أو من شريط الوصول في الموقع: زر "Reduce Motion"
-
----
-
-## 🚀 كيف تشغّل الموقع
-
-### الطريقة الأبسط:
-افتح ملف `index.html` مباشرة بأي متصفح حديث (Chrome, Firefox, Safari, Edge).
-
-### للنشر:
-1. ارفع كل الملفات لأي web hosting مجاني:
-   - **GitHub Pages**: https://pages.github.com/
-   - **Netlify**: https://www.netlify.com/
-   - **Vercel**: https://vercel.com/
-2. شارك الرابط في تقريرك بدل `[Deployed URL]`
-
----
-
-## 📋 ملاحظات للتقرير
-
-في التقرير الكلام عن:
-- `<video>` و `<audio>` - أضفت العناصر مع `<track>` صحيح، لكنك تحتاج تضيف ملفات الـ media الفعلية (welcome.mp4, podcast-12.mp3, welcome-en.vtt, welcome-ar.vtt) في مجلد `assets/` لو تبغين تستخدمين فيديو/صوت حقيقي. وإلا الـ transcripts تكفي كـ alternative.
-- صفحة `sitemap.html` موجودة كاملة.
-- Modal التأكيد قبل الإرسال (undo step) موجود في `register.html`.
-- Timeout warning موجود في `register.html`.
-
----
 
 ## 📜 معايير WCAG 2.2 المُغطاة
 
@@ -174,7 +109,3 @@ art-institute-website/
 | 3.2.3 | Consistent Navigation | AA | ✓ |
 | 3.3.1 | Error Identification | A | ✓ |
 | 3.3.2 | Labels or Instructions | A | ✓ |
-
----
-
-تم البناء ❤ لطلاب HCI3104 - Inclusive Design - جامعة أم القرى
