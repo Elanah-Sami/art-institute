@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Art Institute - Accessible arts education website offering courses in painting, calligraphy, digital design, and sculpture.">
+  <title>Art Institute – Accessible Arts Education</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Skip to main content link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global aria-live region for dynamic announcements (screen readers) -->
+  <div id="live-region" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+  <div id="live-region-assertive" aria-live="assertive" aria-atomic="true" class="sr-only"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Art Institute home">
+        <span class="brand-logo" aria-hidden="true">AI</span>
+        <span>
+          <span>Art Institute</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        ☰ <span>Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- Accessibility toolbar -->
+      <div class="a11y-toolbar" role="toolbar" aria-label="Accessibility options">
+        <div class="a11y-toolbar" role="group" aria-label="Text size">
+          <button class="toolbar-btn" data-font-size="normal" aria-pressed="true" aria-label="Normal text size">A</button>
+          <button class="toolbar-btn" data-font-size="large" aria-pressed="false" aria-label="Large text size">A+</button>
+          <button class="toolbar-btn" data-font-size="x-large" aria-pressed="false" aria-label="Extra large text size">A++</button>
+        </div>
+
+        <div class="a11y-toolbar" role="group" aria-label="Color theme">
+          <button class="toolbar-btn" data-theme-value="light" aria-pressed="true" aria-label="Light theme">☀</button>
+          <button class="toolbar-btn" data-theme-value="dark" aria-pressed="false" aria-label="Dark theme">☾</button>
+          <button class="toolbar-btn" data-theme-value="high-contrast" aria-pressed="false" aria-label="High contrast theme">◑</button>
+        </div>
+
+        <button class="toolbar-btn" data-action="toggle-motion" aria-pressed="false" aria-label="Reduce motion">
+          <span>Reduce Motion</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" role="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Welcome to the Art Institute</h1>
+        <p class="lede">Where creativity meets accessibility. Discover courses in painting, calligraphy, digital design, and sculpture — open to artists of every ability.</p>
+        <div class="hero-actions">
+          <a href="courses.html" class="btn btn-primary">Explore Courses →</a>
+          <a href="register.html" class="btn btn-white">Register Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TL;DR -->
+    <div class="tldr" role="complementary" aria-label="Page summary">
+      <h2>TL;DR</h2>
+      <p>The Art Institute is an inclusive arts education platform offering accessible courses, an online gallery, and free workshops. Built to WCAG 2.2 AA standards for all learners.</p>
+    </div>
+
+    <p class="reading-time" aria-label="Estimated reading time">⏱ Estimated reading time: 3 minutes</p>
+
+    <!-- Featured courses -->
+    <section aria-labelledby="featured-title">
+      <h2 id="featured-title">Featured Programs</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎨</div>
+          <h3>Visual Arts</h3>
+          <p>Master traditional painting techniques from watercolor to oil, guided by award-winning instructors.</p>
+          <a href="courses.html#visual-arts" class="btn btn-secondary">Learn more about Visual Arts</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✒</div>
+          <h3>Arabic Calligraphy</h3>
+          <p>Study the timeless beauty of Arabic script in classical Diwani, Thuluth, and Kufic styles.</p>
+          <a href="courses.html#calligraphy" class="btn btn-secondary">Learn more about Calligraphy</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💻</div>
+          <h3>Digital Design</h3>
+          <p>From UI to motion graphics, build professional digital design skills with accessible tooling.</p>
+          <a href="courses.html#digital" class="btn btn-secondary">Learn more about Digital Design</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🗿</div>
+          <h3>Sculpture</h3>
+          <p>Shape clay, stone, and mixed media in our adaptive studio designed for artists of all abilities.</p>
+          <a href="courses.html#sculpture" class="btn btn-secondary">Learn more about Sculpture</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Video section -->
+    <section aria-labelledby="welcome-video-title">
+      <h2 id="welcome-video-title">Welcome Video</h2>
+      <div class="media-block">
+        <h3>A Tour of Our Programs</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">Duration: 3:24 • Captions and transcript available</p>
+        <video
+          controls
+          width="100%"
+          style="max-width: 800px; display: block; border-radius: 8px;"
+          aria-describedby="video-transcript"
+          preload="metadata"
+        >
+          <source src="assets/welcome.mp4" type="video/mp4">
+          <track kind="captions" src="assets/welcome-en.vtt" srclang="en" label="English Captions" default>
+          Your browser does not support HTML5 video. Please read the transcript below.
+        </video>
+
+        <details class="transcript" id="video-transcript">
+          <summary>Read transcript</summary>
+          <div class="transcript-content">
+            <p><span class="speaker">[Narrator]:</span> Welcome to the Art Institute, where every student has the tools to create.</p>
+            <p><span class="speaker">[Dr. Sarah, Director]:</span> Our mission is simple — make art education accessible to everyone, regardless of ability.</p>
+            <p><span class="speaker">[Student Ahmed]:</span> When I first arrived, I wasn't sure if I could paint with limited hand mobility. The adaptive easels changed everything.</p>
+            <p><span class="speaker">[Narrator]:</span> From visual arts to calligraphy, digital design to sculpture — we have a program for every passion.</p>
+            <p><span class="speaker">[Dr. Sarah]:</span> Join us. Your art belongs here.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Audio section -->
+    <section aria-labelledby="podcast-title">
+      <h2 id="podcast-title">Artist Spotlight Podcast</h2>
+      <div class="media-block">
+        <h3>Episode 12: Conversations with Noura Al-Hamdan</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">Duration: 18:42 • Full transcript available</p>
+        <!-- Visual transcript notice for deaf/hard-of-hearing users -->
+        <div class="audio-caption-notice" role="note" aria-label="Accessibility note for audio content">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          <span><strong>Deaf &amp; Hard-of-Hearing:</strong> Full spoken transcript with speaker identification is available below the player.</span>
+        </div>
+
+        <audio
+          controls
+          style="width: 100%; max-width: 800px; display: block; margin-bottom: 8px;"
+          aria-describedby="audio-caption-label audio-transcript"
+          preload="metadata"
+        >
+          <source src="assets/podcast-12.mp3" type="audio/mpeg">
+          Your browser does not support HTML5 audio. Please read the transcript below.
+        </audio>
+        <p id="audio-caption-label" class="media-caption-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 4 0v2"/></svg>
+          Transcript available below — includes speaker labels for each voice
+        </p>
+
+        <details class="transcript" id="audio-transcript" open>
+          <summary>Read full transcript <span class="transcript-speakers-legend" aria-hidden="true">— <span style="color:var(--accent)">■</span> Host &nbsp; <span style="color:#5b9bd5">■</span> Noura Al-Hamdan</span></summary>
+          <div class="transcript-content">
+            <p><span class="speaker speaker--host">[Host]:</span> Today we're joined by Saudi visual artist Noura Al-Hamdan, whose recent series "Echoes of the Desert" has captured attention internationally.</p>
+            <p><span class="speaker speaker--guest">[Noura Al-Hamdan]:</span> Thank you for having me. I'm honored to share my work with your listeners.</p>
+            <p><span class="speaker speaker--host">[Host]:</span> Your work blends traditional Najdi motifs with contemporary abstraction. How did that evolve?</p>
+            <p><span class="speaker speaker--guest">[Noura Al-Hamdan]:</span> I grew up in Riyadh surrounded by my grandmother's embroidery patterns. When I started painting professionally, I wanted to honor those geometries without copying them...</p>
+            <p><span class="speaker speaker--host">[Host]:</span> That's a beautiful way to describe it. How has your audience responded internationally?</p>
+            <p><span class="speaker speaker--guest">[Noura Al-Hamdan]:</span> The response has been overwhelming. People connect with the geometry even if they don't know its cultural origin — it speaks universally.</p>
+            <p style="font-style: italic; color: var(--text-muted);">[Full transcript continues — 18 minutes total]</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Modal trigger -->
+    <section aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Stay Connected</h2>
+      <p>Subscribe to our weekly newsletter for course updates, exhibition announcements, and inspiration from the creative community.</p>
+      <button class="btn btn-primary" data-modal-open="newsletter-modal" aria-haspopup="dialog">
+        Subscribe to Newsletter
+      </button>
+      <div id="newsletter-success" role="status" aria-live="polite" style="display:none; margin-top:16px; padding:14px 18px; background:var(--bg-secondary); border:1.5px solid var(--border); border-left:4px solid #22c55e; border-radius:var(--radius); font-size:0.95rem; color:var(--text-primary);">
+        ✅ <strong>Successfully subscribed!</strong> A confirmation will be sent to your email address.
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="newsletter-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="newsletter-modal-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="newsletter-modal-title">Subscribe to our Newsletter</h2>
+        <button class="modal-close" data-modal-close aria-label="Close dialog">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>Get weekly updates about new courses, free workshops, and exhibitions — straight to your inbox.</p>
+        <div class="form-field" style="margin-bottom: 16px;">
+          <label for="newsletter-email">Email address <span class="req" aria-label="required">*</span></label>
+          <input type="email" id="newsletter-email" name="email" autocomplete="email" required aria-required="true" aria-describedby="newsletter-email-hint newsletter-email-error">
+          <span class="error-msg" id="newsletter-email-error" role="alert"></span>
+          <span class="hint" id="newsletter-email-hint">We will never share your email with third parties.</span>
+        </div>
+        <div class="form-field">
+          <label for="newsletter-freq">Frequency preference</label>
+          <select id="newsletter-freq" name="frequency">
+            <option value="weekly">Weekly (recommended)</option>
+            <option value="biweekly">Every two weeks</option>
+            <option value="monthly">Monthly</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-modal-close>Cancel</button>
+        <button class="btn btn-primary" id="newsletter-submit">Subscribe</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Accessibility</h3>
+        <ul>
+          <li><a href="sitemap.html">Site Map</a></li>
+          <li><a href="accessibility.html">Accessibility Statement</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li>📞 +966 12 345 6789</li>
+          <li>✉ info@artinstitute.edu.sa</li>
+          <li>📍 Jeddah, Saudi Arabia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art Institute. All rights reserved. WCAG 2.2 AA compliant.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

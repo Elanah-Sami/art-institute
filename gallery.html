@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online gallery showcasing student and faculty artwork at the Art Institute.">
+  <title>Gallery – Art Institute</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global aria-live regions -->
+  <div id="live-region" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+  <div id="live-region-assertive" aria-live="assertive" aria-atomic="true" class="sr-only"></div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Art Institute home">
+        <span class="brand-logo" aria-hidden="true">AI</span>
+        <span><span>Art Institute</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        ☰ <span>Menu</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="a11y-toolbar" role="toolbar" aria-label="Accessibility options">
+        <div class="a11y-toolbar" role="group" aria-label="Text size">
+          <button class="toolbar-btn" data-font-size="normal" aria-pressed="true" aria-label="Normal text size">A</button>
+          <button class="toolbar-btn" data-font-size="large" aria-pressed="false" aria-label="Large text size">A+</button>
+          <button class="toolbar-btn" data-font-size="x-large" aria-pressed="false" aria-label="Extra large text size">A++</button>
+        </div>
+        <div class="a11y-toolbar" role="group" aria-label="Color theme">
+          <button class="toolbar-btn" data-theme-value="light" aria-pressed="true" aria-label="Light theme">☀</button>
+          <button class="toolbar-btn" data-theme-value="dark" aria-pressed="false" aria-label="Dark theme">☾</button>
+          <button class="toolbar-btn" data-theme-value="high-contrast" aria-pressed="false" aria-label="High contrast theme">◑</button>
+        </div>
+        <button class="toolbar-btn" data-action="toggle-motion" aria-pressed="false" aria-label="Reduce motion">
+          <span>Reduce Motion</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" role="main" tabindex="-1">
+
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Gallery</li>
+      </ol>
+    </nav>
+
+    <h1>Student & Faculty Gallery</h1>
+    <p>A curated selection of recent works from our community. Click any piece to read its full description.</p>
+
+    <div class="tldr">
+      <h2>TL;DR</h2>
+      <p>Six featured works from our students and faculty. Each card opens a detailed description including artist statement, medium, and dimensions.</p>
+    </div>
+
+    <section aria-labelledby="featured-works-title">
+      <h2 id="featured-works-title" class="sr-only">Featured Works</h2>
+
+      <div class="gallery-grid">
+
+        <button class="gallery-item" data-modal-open="artwork-1" aria-haspopup="dialog">
+          <div class="gallery-img" role="img" aria-label="Abstract oil painting by Noura Al-Hamdan titled Echoes of the Desert. Warm ochre and umber tones with geometric Najdi patterns.">
+            <span style="font-size: 2.5rem;">🏜️</span>
+          </div>
+          <div class="gallery-caption">
+            <h3>Echoes of the Desert</h3>
+            <p>Noura Al-Hamdan • 2024 • Oil on canvas</p>
+          </div>
+        </button>
+
+        <button class="gallery-item" data-modal-open="artwork-2" aria-haspopup="dialog">
+          <div class="gallery-img" role="img" aria-label="Diwani calligraphy of a verse in flowing black ink on cream paper by master Ibrahim Al-Khattat.">
+            <span style="font-size: 2.5rem;">✒</span>
+          </div>
+          <div class="gallery-caption">
+            <h3>Quranic Verse in Diwani</h3>
+            <p>Ibrahim Al-Khattat • 2024 • Ink on paper</p>
+          </div>
+        </button>
+
+        <button class="gallery-item" data-modal-open="artwork-3" aria-haspopup="dialog">
+          <div class="gallery-img" role="img" aria-label="Digital UI design for a healthcare app by student Maryam Saleh. Features accessible color scheme with high contrast and large tap targets.">
+            <span style="font-size: 2.5rem;">📱</span>
+          </div>
+          <div class="gallery-caption">
+            <h3>HealthApp – Accessible UI</h3>
+            <p>Maryam Saleh • 2025 • Digital design</p>
+          </div>
+        </button>
+
+        <button class="gallery-item" data-modal-open="artwork-4" aria-haspopup="dialog">
+          <div class="gallery-img" role="img" aria-label="Hand-built ceramic sculpture inspired by Saudi date palms. Twisted clay form glazed in terracotta tones by student Khalid Al-Mutairi.">
+            <span style="font-size: 2.5rem;">🏺</span>
+          </div>
+          <div class="gallery-caption">
+            <h3>Date Palm</h3>
+            <p>Khalid Al-Mutairi • 2024 • Glazed ceramic</p>
+          </div>
+        </button>
+
+        <button class="gallery-item" data-modal-open="artwork-5" aria-haspopup="dialog">
+          <div class="gallery-img" role="img" aria-label="Watercolor landscape of Wadi Al-Disah by student Reem Al-Otaibi. Pale blue mountains and yellow sand dunes with palm trees in foreground.">
+            <span style="font-size: 2.5rem;">🏔</span>
+          </div>
+          <div class="gallery-caption">
+            <h3>Wadi Al-Disah</h3>
+            <p>Reem Al-Otaibi • 2025 • Watercolor</p>
+          </div>
+        </button>
+
+        <button class="gallery-item" data-modal-open="artwork-6" aria-haspopup="dialog">
+          <div class="gallery-img" role="img" aria-label="Mixed media collage exploring identity through layered Arabic newspapers and pressed flowers by student Sara Ahmed.">
+            <span style="font-size: 2.5rem;">🌸</span>
+          </div>
+          <div class="gallery-caption">
+            <h3>Layers of Identity</h3>
+            <p>Sara Ahmed • 2024 • Mixed media</p>
+          </div>
+        </button>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Artwork modals -->
+  <div class="modal-backdrop" id="artwork-1" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="artwork-1-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="artwork-1-title">Echoes of the Desert</h2>
+        <button class="modal-close" data-modal-close aria-label="Close artwork details">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Artist:</strong> Noura Al-Hamdan</p>
+        <p><strong>Year:</strong> 2024</p>
+        <p><strong>Medium:</strong> Oil on canvas</p>
+        <p><strong>Dimensions:</strong> 120 × 80 cm</p>
+        <p><strong>Artist statement:</strong> "This work draws on the geometries embroidered into Najdi textiles by my grandmother. Each pattern is both a tribute and a translation — pulling thread into pigment."</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="artwork-2" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="artwork-2-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="artwork-2-title">Quranic Verse in Diwani</h2>
+        <button class="modal-close" data-modal-close aria-label="Close artwork details">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Artist:</strong> Ibrahim Al-Khattat</p>
+        <p><strong>Year:</strong> 2024</p>
+        <p><strong>Medium:</strong> Traditional ink on cream paper</p>
+        <p><strong>Dimensions:</strong> 50 × 70 cm</p>
+        <p><strong>Description:</strong> A composition in classical Diwani script, hand-carved bamboo reed pen, demonstrating the flowing curves and elegant proportions developed in the Ottoman imperial chancellery.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="artwork-3" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="artwork-3-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="artwork-3-title">HealthApp – Accessible UI</h2>
+        <button class="modal-close" data-modal-close aria-label="Close artwork details">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Designer:</strong> Maryam Saleh (Year 3 student)</p>
+        <p><strong>Year:</strong> 2025</p>
+        <p><strong>Medium:</strong> Digital design (Figma)</p>
+        <p><strong>WCAG conformance:</strong> Tested at Level AAA — minimum 7:1 contrast throughout</p>
+        <p><strong>Description:</strong> A medication tracking app designed for older adults. All interactive elements are at least 56×56 px; the color palette uses deep navy and warm gold, verified accessible to all forms of color blindness.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="artwork-4" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="artwork-4-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="artwork-4-title">Date Palm</h2>
+        <button class="modal-close" data-modal-close aria-label="Close artwork details">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Artist:</strong> Khalid Al-Mutairi</p>
+        <p><strong>Year:</strong> 2024</p>
+        <p><strong>Medium:</strong> Glazed ceramic, hand-built</p>
+        <p><strong>Dimensions:</strong> 45 cm height</p>
+        <p><strong>Description:</strong> Created in our adaptive sculpture studio using an ergonomic banding wheel and assistive tools. The twisted form references the iconic date palms of Al-Ahsa.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="artwork-5" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="artwork-5-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="artwork-5-title">Wadi Al-Disah</h2>
+        <button class="modal-close" data-modal-close aria-label="Close artwork details">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Artist:</strong> Reem Al-Otaibi</p>
+        <p><strong>Year:</strong> 2025</p>
+        <p><strong>Medium:</strong> Watercolor on cold-press paper</p>
+        <p><strong>Dimensions:</strong> 35 × 50 cm</p>
+        <p><strong>Description:</strong> A plein-air study captured during the Institute's Tabuk trip. Pale blue mountains rise behind golden sand dunes, with palm trees framing the foreground.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="artwork-6" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="artwork-6-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="artwork-6-title">Layers of Identity</h2>
+        <button class="modal-close" data-modal-close aria-label="Close artwork details">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Artist:</strong> Sara Ahmed</p>
+        <p><strong>Year:</strong> 2024</p>
+        <p><strong>Medium:</strong> Mixed media — newspaper, pressed flowers, ink</p>
+        <p><strong>Dimensions:</strong> 60 × 80 cm</p>
+        <p><strong>Description:</strong> A collage built from a year of saved newspapers, each layer revealing fragments of headlines beneath pressed jasmine and roses. An exploration of memory, language, and place.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Accessibility</h3>
+        <ul>
+          <li><a href="sitemap.html">Site Map</a></li>
+          <li><a href="accessibility.html">Accessibility Statement</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li>📞 +966 12 345 6789</li>
+          <li>✉ info@artinstitute.edu.sa</li>
+          <li>📍 Jeddah, Saudi Arabia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art Institute. All rights reserved. WCAG 2.2 AA compliant.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

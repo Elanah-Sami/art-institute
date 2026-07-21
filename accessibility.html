@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accessibility Statement for the Art Institute website — our commitment to WCAG 2.2 AA compliance and inclusive design.">
+  <title>Accessibility Statement – Art Institute</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Skip to main content link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global aria-live regions -->
+  <div id="live-region" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+  <div id="live-region-assertive" aria-live="assertive" aria-atomic="true" class="sr-only"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Art Institute home">
+        <span class="brand-logo" aria-hidden="true">AI</span>
+        <span>
+          <span>Art Institute</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        ☰ <span>Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- Accessibility toolbar -->
+      <div class="a11y-toolbar" role="toolbar" aria-label="Accessibility options">
+        <div class="a11y-toolbar" role="group" aria-label="Text size">
+          <button class="toolbar-btn" data-font-size="normal" aria-pressed="true" aria-label="Normal text size">A</button>
+          <button class="toolbar-btn" data-font-size="large" aria-pressed="false" aria-label="Large text size">A+</button>
+          <button class="toolbar-btn" data-font-size="x-large" aria-pressed="false" aria-label="Extra large text size">A++</button>
+        </div>
+        <div class="a11y-toolbar" role="group" aria-label="Color theme">
+          <button class="toolbar-btn" data-theme-value="light" aria-pressed="true" aria-label="Light theme">☀</button>
+          <button class="toolbar-btn" data-theme-value="dark" aria-pressed="false" aria-label="Dark theme">☾</button>
+          <button class="toolbar-btn" data-theme-value="high-contrast" aria-pressed="false" aria-label="High contrast theme">◑</button>
+        </div>
+        <button class="toolbar-btn" data-action="toggle-motion" aria-pressed="false" aria-label="Reduce motion">
+          <span>Reduce Motion</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" role="main" tabindex="-1">
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Accessibility Statement</li>
+      </ol>
+    </nav>
+
+    <div class="tldr" role="complementary" aria-label="Page summary">
+      <h2>TL;DR</h2>
+      <p>This website targets WCAG 2.2 Level AA compliance. We are committed to making art education accessible to all. Contact us at <a href="mailto:access@artinstitute.edu.sa">access@artinstitute.edu.sa</a> to report any barriers.</p>
+    </div>
+
+    <p class="reading-time" aria-label="Estimated reading time">⏱ Estimated reading time: 3 minutes</p>
+
+    <h1>Accessibility Statement</h1>
+    <p style="color: var(--text-muted); font-size: 0.9rem;">Last updated: June 2026</p>
+
+    <!-- 1. Commitment Statement -->
+    <section aria-labelledby="commitment-title">
+      <h2 id="commitment-title">Our Commitment to Accessibility</h2>
+      <p>
+        The Art Institute is committed to ensuring that our website and digital resources are accessible
+        to all users, including people with disabilities. We believe that access to arts education is a
+        universal right, and we strive to remove every digital barrier that might stand in the way of
+        that access.
+      </p>
+      <p>
+        Accessibility is not an afterthought — it is a core design principle embedded into every page,
+        interaction, and piece of content we produce. We continuously review and improve our website
+        to meet and exceed recognized accessibility standards.
+      </p>
+    </section>
+
+    <!-- 2. Conformance Status -->
+    <section aria-labelledby="conformance-title">
+      <h2 id="conformance-title">Conformance Status</h2>
+      <p>
+        This website aims to conform to the
+        <a href="https://www.w3.org/TR/WCAG22/" rel="external">Web Content Accessibility Guidelines (WCAG) 2.2 Level AA</a>.
+        These guidelines explain how to make web content more accessible to people with disabilities.
+        Conformance with these guidelines helps make the web more usable for everyone.
+      </p>
+
+      <h3>Standards and Techniques Applied</h3>
+      <ul>
+        <li>Semantic HTML5 with correct landmark roles (<code>main</code>, <code>nav</code>, <code>header</code>, <code>footer</code>)</li>
+        <li>ARIA attributes (<code>aria-label</code>, <code>aria-live</code>, <code>aria-required</code>, <code>aria-expanded</code>, <code>aria-modal</code>) where native HTML is insufficient</li>
+        <li>Logical heading hierarchy (H1 → H2 → H3) on every page</li>
+        <li><code>lang</code> attribute on all pages; updated dynamically when switching to Arabic</li>
+        <li>Keyboard focus management including focus trap in modals and focus return on close</li>
+        <li>Skip-to-main-content link on every page</li>
+        <li>Color contrast ratios meeting or exceeding 4.5:1 for body text and 3:1 for large text</li>
+        <li>Three color themes: Light, Dark, and High Contrast — user preference persisted via <code>localStorage</code></li>
+        <li>Three text size modes: Normal, Large, Extra-Large</li>
+        <li>Reduce Motion option respecting <code>prefers-reduced-motion</code></li>
+        <li>WebVTT captions with voice spans (<code>&lt;v Speaker&gt;</code>) and styled <code>::cue</code> rules on the Welcome Video</li>
+        <li>Native HTML5 <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code> elements with browser-native controls for full keyboard accessibility</li>
+        <li>Visual transcript notice above the audio player identifies speaker labels for deaf and hard-of-hearing users; transcript is expanded by default</li>
+        <li>Global <code>aria-live</code> regions (polite and assertive) on every page for dynamic announcements — form errors, subscription confirmations, and session warnings</li>
+        <li>Full transcripts for all video and audio content</li>
+        <li>All form fields linked to visible labels, error messages announced via <code>role="alert"</code></li>
+        <li>Autocomplete attributes on registration form fields</li>
+        <li>Breadcrumb navigation and site map for wayfinding</li>
+        <li>TL;DR summaries and estimated reading times for long pages</li>
+      </ul>
+    </section>
+
+    <!-- 3. Known Limitations -->
+    <section aria-labelledby="limitations-title">
+      <h2 id="limitations-title">Known Limitations</h2>
+      <p>
+        Despite our best efforts, some areas of the website are not yet fully accessible. We are
+        actively working to resolve these issues. Known limitations are listed below:
+      </p>
+
+      <div class="card" style="border-left: 4px solid var(--accent); padding: 20px; margin-bottom: 16px;">
+        <h3 style="margin-top: 0;">1. Gallery Images — CSS Gradient Placeholders</h3>
+        <p>
+          Artwork images in the Gallery are represented as CSS gradient placeholders rather than
+          real photographs. Each placeholder has a descriptive <code>aria-label</code> and
+          <code>role="img"</code>, so screen reader users receive a meaningful description; however,
+          sighted users cannot view the actual artwork.
+        </p>
+        <p style="color: var(--text-muted); font-size: 0.9rem;"><strong>Affected users:</strong> Sighted users. <strong>Planned resolution:</strong> Real artwork photography will replace placeholders by August 2026.</p>
+      </div>
+
+      <div class="card" style="border-left: 4px solid var(--accent); padding: 20px; margin-bottom: 16px;">
+        <h3 style="margin-top: 0;">2. PDF Course Syllabi — Not Yet Available</h3>
+        <p>
+          Downloadable course syllabi are referenced in the Courses page but have not yet been
+          produced. When created, they will be provided in both tagged PDF and plain HTML formats to
+          ensure screen reader compatibility.
+        </p>
+        <p style="color: var(--text-muted); font-size: 0.9rem;"><strong>Affected users:</strong> All users. <strong>Planned resolution:</strong> Syllabi will be available by September 2026.</p>
+      </div>
+    </section>
+
+    <!-- 4. Feedback and Contact -->
+    <section aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Feedback and Contact</h2>
+      <p>
+        We welcome your feedback on the accessibility of the Art Institute website. If you experience
+        any barriers, cannot access any content, or need information in an alternative format, please
+        contact us using the details below. We aim to respond to accessibility inquiries within
+        <strong>2 business days</strong>.
+      </p>
+
+      <ul style="list-style: none; padding: 0; display: grid; gap: 12px; margin-top: 16px;">
+        <li>
+          ♿ <strong>Accessibility email:</strong>
+          <a href="mailto:access@artinstitute.edu.sa">access@artinstitute.edu.sa</a>
+        </li>
+        <li>
+          📞 <strong>Accessibility hotline:</strong>
+          <a href="tel:+966123456789">+966 12 345 6789</a>
+          <span style="color: var(--text-muted); font-size: 0.9rem;">(Sunday–Thursday, 9 AM – 5 PM)</span>
+        </li>
+        <li>
+          📍 <strong>Address:</strong> Al-Salama District, Jeddah 23456, Saudi Arabia
+        </li>
+      </ul>
+
+      <p style="margin-top: 24px;">
+        If you are not satisfied with our response, you may contact the
+        <a href="https://www.w3.org/WAI/" rel="external">W3C Web Accessibility Initiative (WAI)</a>
+        for further guidance.
+      </p>
+    </section>
+
+    <!-- Formal Assessment -->
+    <section aria-labelledby="assessment-title">
+      <h2 id="assessment-title">Assessment Approach</h2>
+      <p>The Art Institute assessed the accessibility of this website using the following methods:</p>
+      <ul>
+        <li><strong>Automated tools:</strong> WAVE, Accessibility Cloud Lite, and AEL Accessibility Checker</li>
+        <li><strong>Screen reader testing:</strong> NVDA (Windows) and VoiceOver (macOS/iOS)</li>
+        <li><strong>Keyboard-only navigation:</strong> All interactive elements tested without a mouse</li>
+        <li><strong>Color contrast analysis:</strong> Verified with the WebAIM Contrast Checker</li>
+        <li><strong>Browser zoom testing:</strong> Layout verified at 200% zoom in Chrome and Firefox</li>
+        <li><strong>User testing:</strong> Reviewed with input from disability advocates during design</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Accessibility</h3>
+        <ul>
+          <li><a href="sitemap.html">Site Map</a></li>
+          <li><a href="accessibility.html" aria-current="page">Accessibility Statement</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li>📞 +966 12 345 6789</li>
+          <li>✉ info@artinstitute.edu.sa</li>
+          <li>📍 Jeddah, Saudi Arabia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art Institute. All rights reserved. WCAG 2.2 AA compliant.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

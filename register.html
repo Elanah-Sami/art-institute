@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for courses at the Art Institute. Accessible registration form with autocomplete and real-time validation.">
+  <title>Register – Art Institute</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global aria-live regions -->
+  <div id="live-region" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+  <div id="live-region-assertive" aria-live="assertive" aria-atomic="true" class="sr-only"></div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Art Institute home">
+        <span class="brand-logo" aria-hidden="true">AI</span>
+        <span><span>Art Institute</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        ☰ <span>Menu</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html" aria-current="page">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="a11y-toolbar" role="toolbar" aria-label="Accessibility options">
+        <div class="a11y-toolbar" role="group" aria-label="Text size">
+          <button class="toolbar-btn" data-font-size="normal" aria-pressed="true" aria-label="Normal text size">A</button>
+          <button class="toolbar-btn" data-font-size="large" aria-pressed="false" aria-label="Large text size">A+</button>
+          <button class="toolbar-btn" data-font-size="x-large" aria-pressed="false" aria-label="Extra large text size">A++</button>
+        </div>
+        <div class="a11y-toolbar" role="group" aria-label="Color theme">
+          <button class="toolbar-btn" data-theme-value="light" aria-pressed="true" aria-label="Light theme">☀</button>
+          <button class="toolbar-btn" data-theme-value="dark" aria-pressed="false" aria-label="Dark theme">☾</button>
+          <button class="toolbar-btn" data-theme-value="high-contrast" aria-pressed="false" aria-label="High contrast theme">◑</button>
+        </div>
+        <button class="toolbar-btn" data-action="toggle-motion" aria-pressed="false" aria-label="Reduce motion">
+          <span>Reduce Motion</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" role="main" tabindex="-1">
+
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Register</li>
+      </ol>
+    </nav>
+
+    <h1>Course Registration</h1>
+    <p>Complete the form below to register for a course. Required fields are marked with an asterisk (<span aria-label="required">*</span>). You will have a chance to review your information before final submission.</p>
+
+    <div class="tldr">
+      <h2>TL;DR</h2>
+      <p>Fill in your personal details, choose a course, optionally tell us about any accommodations you need, and confirm. We will send a confirmation email within 24 hours.</p>
+    </div>
+
+    <form id="registration-form" class="form-container" novalidate aria-describedby="form-instructions">
+
+      <p id="form-instructions" class="sr-only">
+        All required fields are marked. Errors will appear below each field. You may review your submission before confirming.
+      </p>
+
+      <!-- Personal Information -->
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <div class="form-row two-col">
+          <div class="form-field">
+            <label for="first-name">First Name <span class="req" aria-label="required">*</span></label>
+            <input type="text" id="first-name" name="first-name" required aria-required="true" autocomplete="given-name" aria-describedby="first-name-error">
+            <span class="error-msg" id="first-name-error" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="last-name">Last Name <span class="req" aria-label="required">*</span></label>
+            <input type="text" id="last-name" name="last-name" required aria-required="true" autocomplete="family-name" aria-describedby="last-name-error">
+            <span class="error-msg" id="last-name-error" role="alert"></span>
+          </div>
+        </div>
+
+        <div class="form-row two-col">
+          <div class="form-field">
+            <label for="email">Email Address <span class="req" aria-label="required">*</span></label>
+            <input type="email" id="email" name="email" required aria-required="true" autocomplete="email" aria-describedby="email-hint email-error">
+            <span class="hint" id="email-hint">We will send your confirmation here.</span>
+            <span class="error-msg" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Phone Number <span class="req" aria-label="required">*</span></label>
+            <input type="tel" id="phone" name="phone" required aria-required="true" autocomplete="tel" placeholder="05XXXXXXXX" aria-describedby="phone-hint phone-error">
+            <span class="hint" id="phone-hint">Saudi number starting with 05.</span>
+            <span class="error-msg" id="phone-error" role="alert"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" autocomplete="bday">
+            <span class="hint">Optional — helps us recommend age-appropriate workshops.</span>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Course Selection -->
+      <fieldset>
+        <legend>Course Selection</legend>
+
+        <div class="form-field">
+          <label for="course">Choose a Course <span class="req" aria-label="required">*</span></label>
+          <select id="course" name="course" required aria-required="true" aria-describedby="course-error">
+            <option value="">— Please select —</option>
+            <optgroup label="Visual Arts">
+              <option value="watercolor">Watercolor Fundamentals (Beginner)</option>
+              <option value="oil-advanced">Advanced Oil Painting (Advanced)</option>
+            </optgroup>
+            <optgroup label="Arabic Calligraphy">
+              <option value="diwani">Diwani Script Foundations (Beginner)</option>
+              <option value="thuluth">Thuluth Mastery (Intermediate)</option>
+            </optgroup>
+            <optgroup label="Digital Design">
+              <option value="ui-accessible">Accessible UI Design (Intermediate)</option>
+              <option value="motion">Motion Graphics (Intermediate)</option>
+            </optgroup>
+            <optgroup label="Sculpture">
+              <option value="clay">Clay Modeling Workshop (All Levels)</option>
+            </optgroup>
+          </select>
+          <span class="error-msg" id="course-error" role="alert"></span>
+        </div>
+
+        <div class="form-field" role="group" aria-labelledby="format-label">
+          <span id="format-label" style="font-weight: 600; margin-bottom: 8px; display: block;">Preferred Format</span>
+          <div class="check-row">
+            <input type="radio" id="format-inperson" name="format" value="inperson" checked>
+            <label for="format-inperson">In-person (Jeddah campus)</label>
+          </div>
+          <div class="check-row">
+            <input type="radio" id="format-online" name="format" value="online">
+            <label for="format-online">Online (live sessions)</label>
+          </div>
+          <div class="check-row">
+            <input type="radio" id="format-hybrid" name="format" value="hybrid">
+            <label for="format-hybrid">Hybrid (mix of both)</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Accessibility Needs -->
+      <fieldset>
+        <legend>Accessibility & Accommodations</legend>
+        <p style="margin-top: 0; color: var(--text-secondary); font-size: 0.95rem;">Tell us how we can best support your learning. All information is kept confidential.</p>
+
+        <div class="form-field" role="group" aria-labelledby="needs-label">
+          <span id="needs-label" style="font-weight: 600; margin-bottom: 8px; display: block;">I may benefit from: (select all that apply)</span>
+          <div class="check-row">
+            <input type="checkbox" id="need-screenreader" name="needs" value="screen-reader">
+            <label for="need-screenreader">Screen reader compatible materials</label>
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="need-captions" name="needs" value="captions">
+            <label for="need-captions">Captioned video lessons</label>
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="need-largeprint" name="needs" value="large-print">
+            <label for="need-largeprint">Large-print handouts</label>
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="need-mobility" name="needs" value="mobility">
+            <label for="need-mobility">Wheelchair-accessible workstation</label>
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="need-quiet" name="needs" value="quiet">
+            <label for="need-quiet">Quiet/low-sensory environment</label>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="notes">Additional notes (optional)</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Tell us anything else that would help us prepare for your participation..." aria-describedby="notes-hint"></textarea>
+          <span class="hint" id="notes-hint">Maximum 500 characters. No personal medical information needed.</span>
+        </div>
+      </fieldset>
+
+      <!-- Consent -->
+      <fieldset>
+        <legend>Confirmation</legend>
+
+        <div class="check-row">
+          <input type="checkbox" id="consent" name="consent" required aria-required="true" aria-describedby="consent-error">
+          <label for="consent">I confirm that the information above is accurate and I agree to the <a href="#">course terms</a>. <span class="req" aria-label="required">*</span></label>
+        </div>
+        <span class="error-msg" id="consent-error" role="alert"></span>
+      </fieldset>
+
+      <!-- Form actions -->
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Review & Submit</button>
+        <button type="button" class="btn btn-danger" data-action="reset-form">Reset Form</button>
+      </div>
+
+      <!-- Status / Live region for announcements -->
+      <div id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></div>
+    </form>
+
+  </main>
+
+  <!-- Confirmation modal (undo step) -->
+  <div class="modal-backdrop" id="confirm-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="confirm-modal-title">Review Your Registration</h2>
+        <button class="modal-close" data-modal-close aria-label="Close dialog and edit form">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>Please review your registration details. If everything looks correct, click <strong>Confirm Submission</strong>. To make changes, click <strong>Go Back</strong>.</p>
+        <p style="background: var(--bg-tertiary); padding: 12px; border-radius: 8px; font-size: 0.9rem;">
+          ℹ This is your last chance to edit. After confirmation, you will receive an email with your registration details.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-modal-close>Go Back & Edit</button>
+        <button class="btn btn-primary" onclick="FormValidator.finalSubmit()">Confirm Submission</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeout warning -->
+  <div class="timeout-warning" id="timeout-warning" aria-hidden="true" role="alertdialog" aria-labelledby="timeout-msg">
+    <span id="timeout-msg">Your session will expire soon. Do you need more time?</span>
+    <button data-action="extend-session">Give me more time</button>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Accessibility</h3>
+        <ul>
+          <li><a href="sitemap.html">Site Map</a></li>
+          <li><a href="accessibility.html">Accessibility Statement</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li>📞 +966 12 345 6789</li>
+          <li>✉ info@artinstitute.edu.sa</li>
+          <li>📍 Jeddah, Saudi Arabia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art Institute. All rights reserved. WCAG 2.2 AA compliant.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

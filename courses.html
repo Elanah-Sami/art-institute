@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all courses at the Art Institute - painting, calligraphy, digital design, and sculpture programs.">
+  <title>Courses – Art Institute</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global aria-live regions -->
+  <div id="live-region" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+  <div id="live-region-assertive" aria-live="assertive" aria-atomic="true" class="sr-only"></div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Art Institute home">
+        <span class="brand-logo" aria-hidden="true">AI</span>
+        <span><span>Art Institute</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        ☰ <span>Menu</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html" aria-current="page">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="a11y-toolbar" role="toolbar" aria-label="Accessibility options">
+        <div class="a11y-toolbar" role="group" aria-label="Text size">
+          <button class="toolbar-btn" data-font-size="normal" aria-pressed="true" aria-label="Normal text size">A</button>
+          <button class="toolbar-btn" data-font-size="large" aria-pressed="false" aria-label="Large text size">A+</button>
+          <button class="toolbar-btn" data-font-size="x-large" aria-pressed="false" aria-label="Extra large text size">A++</button>
+        </div>
+        <div class="a11y-toolbar" role="group" aria-label="Color theme">
+          <button class="toolbar-btn" data-theme-value="light" aria-pressed="true" aria-label="Light theme">☀</button>
+          <button class="toolbar-btn" data-theme-value="dark" aria-pressed="false" aria-label="Dark theme">☾</button>
+          <button class="toolbar-btn" data-theme-value="high-contrast" aria-pressed="false" aria-label="High contrast theme">◑</button>
+        </div>
+        <button class="toolbar-btn" data-action="toggle-motion" aria-pressed="false" aria-label="Reduce motion">
+          <span>Reduce Motion</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" role="main" tabindex="-1">
+
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Courses</li>
+      </ol>
+    </nav>
+
+    <h1>Our Courses</h1>
+    <p>Browse our full catalog of accessible art programs. Each course meets WCAG 2.2 AA standards in delivery, and our instructors are trained in inclusive teaching methods.</p>
+
+    <div class="tldr">
+      <h2>TL;DR</h2>
+      <p>We offer 4 program tracks (Visual Arts, Calligraphy, Digital Design, Sculpture) with beginner to advanced levels. All courses are available in Arabic and English, with captions on every video lesson.</p>
+    </div>
+
+    <p class="reading-time">⏱ Estimated reading time: 5 minutes</p>
+
+    <!-- Visual Arts -->
+    <section id="visual-arts" aria-labelledby="visual-arts-title">
+      <h2 id="visual-arts-title">🎨 Visual Arts</h2>
+      <p>Master traditional painting techniques including watercolor, acrylic, and oil. Our visual arts program covers <abbr title="The art of representing physical objects on a two-dimensional surface">drawing</abbr>, color theory, composition, and contemporary practice.</p>
+
+      <div class="course-list">
+        <article class="course-item">
+          <div>
+            <h3>Watercolor Fundamentals</h3>
+            <div class="course-meta">
+              <span class="tag">Beginner</span>
+              <span class="tag">8 weeks</span>
+              <span class="tag">Saturdays 10am</span>
+              <span class="tag">In-person + Online</span>
+            </div>
+            <p>Learn wet-on-wet, dry brush, and glazing techniques. Materials provided. Instructor: Dr. Layla Hassan.</p>
+          </div>
+          <a href="register.html?course=watercolor" class="btn btn-primary">Enroll in Watercolor Fundamentals</a>
+        </article>
+
+        <article class="course-item">
+          <div>
+            <h3>Advanced Oil Painting</h3>
+            <div class="course-meta">
+              <span class="tag">Advanced</span>
+              <span class="tag">12 weeks</span>
+              <span class="tag">Wednesdays 6pm</span>
+              <span class="tag">In-person</span>
+            </div>
+            <p>Build a portfolio of 6 finished oil works. Prerequisites: 1 year painting experience. Instructor: Prof. Omar Rashid.</p>
+          </div>
+          <a href="register.html?course=oil-advanced" class="btn btn-primary">Enroll in Advanced Oil Painting</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Calligraphy -->
+    <section id="calligraphy" aria-labelledby="calligraphy-title">
+      <h2 id="calligraphy-title">✒ Arabic Calligraphy</h2>
+      <p>Study the classical scripts of Arabic calligraphy under master calligraphers certified by the International Foundation for Islamic Arts.</p>
+
+      <div class="course-list">
+        <article class="course-item">
+          <div>
+            <h3>Diwani Script Foundations</h3>
+            <div class="course-meta">
+              <span class="tag">Beginner</span>
+              <span class="tag">10 weeks</span>
+              <span class="tag">Mondays 7pm</span>
+              <span class="tag">In-person + Online</span>
+            </div>
+            <p>Learn the flowing curves of the Diwani script developed in the Ottoman court. Tools and ink included.</p>
+          </div>
+          <a href="register.html?course=diwani" class="btn btn-primary">Enroll in Diwani Foundations</a>
+        </article>
+
+        <article class="course-item">
+          <div>
+            <h3>Thuluth Mastery</h3>
+            <div class="course-meta">
+              <span class="tag">Intermediate</span>
+              <span class="tag">16 weeks</span>
+              <span class="tag">Tuesdays 7pm</span>
+              <span class="tag">In-person</span>
+            </div>
+            <p>Master the proportional rules of Thuluth, the script of Quranic chapter headings. Final project: a personal composition.</p>
+          </div>
+          <a href="register.html?course=thuluth" class="btn btn-primary">Enroll in Thuluth Mastery</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Digital -->
+    <section id="digital" aria-labelledby="digital-title">
+      <h2 id="digital-title">💻 Digital Design</h2>
+      <p>Modern digital design tools paired with accessibility-first principles. Every assignment is reviewed against <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> standards.</p>
+
+      <div class="course-list">
+        <article class="course-item">
+          <div>
+            <h3>Accessible UI Design</h3>
+            <div class="course-meta">
+              <span class="tag">Intermediate</span>
+              <span class="tag">10 weeks</span>
+              <span class="tag">Thursdays 5pm</span>
+              <span class="tag">Online</span>
+            </div>
+            <p>Design interfaces that work for everyone. Learn Figma, contrast tools, and inclusive design patterns.</p>
+          </div>
+          <a href="register.html?course=ui-accessible" class="btn btn-primary">Enroll in Accessible UI Design</a>
+        </article>
+
+        <article class="course-item">
+          <div>
+            <h3>Motion Graphics for Storytelling</h3>
+            <div class="course-meta">
+              <span class="tag">Intermediate</span>
+              <span class="tag">8 weeks</span>
+              <span class="tag">Sundays 4pm</span>
+              <span class="tag">Online</span>
+            </div>
+            <p>Animation principles with After Effects. All lessons include reduced-motion alternative previews.</p>
+          </div>
+          <a href="register.html?course=motion" class="btn btn-primary">Enroll in Motion Graphics</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sculpture -->
+    <section id="sculpture" aria-labelledby="sculpture-title">
+      <h2 id="sculpture-title">🗿 Sculpture</h2>
+      <p>Our adaptive sculpture studio features adjustable workstations, ergonomic tools, and assistive devices for artists with motor impairments or low vision.</p>
+
+      <div class="course-list">
+        <article class="course-item">
+          <div>
+            <h3>Clay Modeling Workshop</h3>
+            <div class="course-meta">
+              <span class="tag">All Levels</span>
+              <span class="tag">6 weeks</span>
+              <span class="tag">Fridays 9am</span>
+              <span class="tag">In-person</span>
+            </div>
+            <p>Introduction to hand-building and sculpting in clay. Tactile techniques especially suitable for blind and low-vision students.</p>
+          </div>
+          <a href="register.html?course=clay" class="btn btn-primary">Enroll in Clay Modeling</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Accessibility</h3>
+        <ul>
+          <li><a href="sitemap.html">Site Map</a></li>
+          <li><a href="accessibility.html">Accessibility Statement</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li>📞 +966 12 345 6789</li>
+          <li>✉ info@artinstitute.edu.sa</li>
+          <li>📍 Jeddah, Saudi Arabia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art Institute. All rights reserved. WCAG 2.2 AA compliant.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
